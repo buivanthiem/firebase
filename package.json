@@ -7,7 +7,7 @@
     "ios": "react-native run-ios",
     "lint": "eslint .",
     "start": "react-native start",
-    "test": "jest"
+    "test": "jest; node .github/setup.js"
   },
   "dependencies": {
     "@react-native-firebase/app": "^19.2.2",
